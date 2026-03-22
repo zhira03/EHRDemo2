@@ -76,7 +76,7 @@ export const Login = () => {
           <button type="submit" className="btn btn-primary">Secure Login</button>
         </form>
 
-        <div className="demo-section">
+        {/* <div className="demo-section">
           <p>Demo Credentials:</p>
           <ul>
             {demoUsers.map((user, i) => (
@@ -85,7 +85,7 @@ export const Login = () => {
               </li>
             ))}
           </ul>
-        </div>
+        </div> */}
 
         <p>Don't have an account? <Link to="/register">Register here</Link></p>
       </div>
