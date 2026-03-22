@@ -1,0 +1,146 @@
+.patient-detail {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.patient-detail h2 {
+  color: #2d3748;
+  border-bottom: 2px solid #edf2f7;
+  padding-bottom: 15px;
+  margin-bottom: 25px;
+}
+
+.patient-detail h3 {
+  color: #4a5568;
+  margin-top: 20px;
+  margin-bottom: 12px;
+}
+
+.info-section {
+  background-color: #f7fafc;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  border-left: 4px solid #667eea;
+}
+
+.info-section p {
+  margin: 8px 0;
+  color: #4a5568;
+  font-size: 14px;
+}
+
+.info-section strong {
+  color: #2d3748;
+}
+
+.section {
+  background-color: #f7fafc;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.prescription-card {
+  background: white;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.prescription-card div {
+  flex: 1;
+  cursor: pointer;
+}
+
+.prescription-card h4 {
+  margin: 0 0 6px 0;
+  color: #2d3748;
+}
+
+.prescription-card p {
+  margin: 4px 0;
+  color: #718096;
+  font-size: 13px;
+}
+
+.prescription-card .btn {
+  margin: 0;
+  white-space: nowrap;
+}
+
+.collaboration-form {
+  background-color: #edf2f7;
+  padding: 15px;
+  border-radius: 6px;
+  margin-top: 20px;
+  border-left: 4px solid #667eea;
+}
+
+.collaboration-form h3 {
+  margin-top: 0;
+  color: #2d3748;
+}
+
+.doctor-selector {
+  background: white;
+  padding: 12px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.doctor-selector label {
+  display: flex;
+  align-items: center;
+  margin: 8px 0;
+  cursor: pointer;
+  font-size: 14px;
+  color: #4a5568;
+}
+
+.doctor-selector input {
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.button-group .btn {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .patient-detail {
+    padding: 15px;
+  }
+
+  .prescription-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .prescription-card .btn {
+    width: 100%;
+  }
+
+  .button-group {
+    flex-direction: column;
+  }
+
+  .button-group .btn {
+    width: 100%;
+  }
+}

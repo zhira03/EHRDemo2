@@ -1,0 +1,29 @@
+Node Modules (.npm dependencies - install with npm install):
+- express: Web framework
+- mongoose: MongoDB object modeling
+- bcryptjs: Password hashing
+- jsonwebtoken: JWT authentication
+- dotenv: Environment variables
+- socket.io: Real-time bidirectional communication
+- cors: Cross-origin resource sharing
+- express-validator: Input validation
+- axios: HTTP client
+- react-router-dom: Client-side routing
+- socket.io-client: Socket.io client for React
+
+Database: MongoDB (local or Atlas)
+- Database Name: ehr_system
+- Collections: users, patients, prescriptions, drugs, collaborations, notifications
+
+Synthetic Data: 
+- 9 demo users (3 doctors, 2 pharmacists, 3 patients, 1 admin)
+- 3 patient profiles with medical history
+- 10 common medications with interaction data
+
+Server: http://localhost:5000
+Frontend: http://localhost:3000
+
+Demo Accounts:
+1. Doctor: emily.johnson@hospital.com (Cardiology specialist)
+2. Pharmacist: rachel.davis@pharmacy.com
+3. Patient: john.doe@email.com

@@ -1,0 +1,192 @@
+.prescription-detail {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.prescription-detail h2 {
+  color: #2d3748;
+  border-bottom: 2px solid #edf2f7;
+  padding-bottom: 15px;
+  margin-bottom: 25px;
+}
+
+.info-section {
+  margin-bottom: 25px;
+  padding: 15px;
+  background-color: #f7fafc;
+  border-radius: 6px;
+  border-left: 4px solid #667eea;
+}
+
+.info-section h3 {
+  color: #2d3748;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.info-section p {
+  margin: 8px 0;
+  color: #4a5568;
+  font-size: 14px;
+}
+
+.info-section strong {
+  color: #2d3748;
+}
+
+.medication-item {
+  background: white;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: 1px solid #e2e8f0;
+}
+
+.medication-item h4 {
+  margin: 0 0 8px 0;
+  color: #2d3748;
+}
+
+.medication-item p {
+  margin: 4px 0;
+  color: #718096;
+  font-size: 13px;
+}
+
+.alert-section {
+  background-color: #fffaf0;
+  border-left-color: #ed8936;
+}
+
+.interaction-item {
+  background: white;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border-left: 4px solid #f56565;
+}
+
+.interaction-item p {
+  margin: 4px 0;
+  color: #4a5568;
+  font-size: 13px;
+}
+
+.collaboration-section {
+  background-color: #ebf8ff;
+  border-left: 4px solid #3182ce;
+  padding: 15px;
+  border-radius: 6px;
+  margin-top: 25px;
+}
+
+.collaboration-section h3 {
+  color: #2c5282;
+  margin-top: 0;
+}
+
+.collaborators {
+  background: white;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+}
+
+.collaborators p {
+  margin: 8px 0;
+  color: #4a5568;
+  font-size: 13px;
+}
+
+.collaborators ul {
+  margin: 8px 0 0 20px;
+  padding: 0;
+  list-style: none;
+}
+
+.collaborators li {
+  margin: 4px 0;
+  color: #4a5568;
+  font-size: 13px;
+}
+
+.messages-section {
+  margin-top: 15px;
+}
+
+.messages-section h4 {
+  margin: 0 0 12px 0;
+  color: #2c5282;
+}
+
+.messages-list {
+  background: white;
+  padding: 12px;
+  border-radius: 5px;
+  max-height: 300px;
+  overflow-y: auto;
+  margin-bottom: 12px;
+}
+
+.message {
+  padding: 10px;
+  margin-bottom: 8px;
+  background-color: #f7fafc;
+  border-radius: 4px;
+  border-left: 3px solid #3182ce;
+  font-size: 13px;
+}
+
+.message strong {
+  color: #2c5282;
+}
+
+.message small {
+  display: block;
+  color: #a0aec0;
+  margin-top: 4px;
+}
+
+.message.alert {
+  border-left-color: #ed8936;
+  background-color: #fffaf0;
+}
+
+.message-form {
+  display: flex;
+  gap: 10px;
+}
+
+.message-form input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #cbd5e0;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+.message-form button {
+  margin: 0;
+  padding: 10px 20px;
+}
+
+@media (max-width: 600px) {
+  .prescription-detail {
+    padding: 15px;
+  }
+
+  .info-section {
+    padding: 12px;
+  }
+
+  .message-form {
+    flex-direction: column;
+  }
+
+  .message-form input,
+  .message-form button {
+    width: 100%;
+  }
+}
